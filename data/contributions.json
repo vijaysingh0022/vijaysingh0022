@@ -2084,5 +2084,27 @@
       "forks": 0,
       "pushed_at": "2026-11-18T19:25:49Z"
     }
-  }
+  },
+  "languages": [
+    {
+      "language": "JavaScript",
+      "bytes": 5472971,
+      "percent": 96.8
+    },
+    {
+      "language": "HTML",
+      "bytes": 146555,
+      "percent": 2.6
+    },
+    {
+      "language": "Python",
+      "bytes": 19268,
+      "percent": 0.3
+    },
+    {
+      "language": "CSS",
+      "bytes": 14984,
+      "percent": 0.3
+    }
+  ]
 }
